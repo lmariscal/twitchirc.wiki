@@ -15,6 +15,7 @@ Here you an find all Information about the Lib also some mini tutorials aobut ho
 * If User is Sub
 * If User is Follower
 * Ban/TimeOut User
+* Is Stream Live
 
 ***
 ### Util
