@@ -35,4 +35,4 @@ public class Main {
 ```
 ***
 #### Next Topic: 
-Join a Channel
+[Join a Channel](https://github.com/CavariuX/TwitchIRC/wiki/Join-a-Channel)
