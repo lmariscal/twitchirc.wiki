@@ -1,0 +1,23 @@
+# TwitchIRC Lib made by CavariuX
+###TwitchIRC v0.01
+Here you an find all Information about the Lib also some mini tutorials aobut how to create your Bot!
+
+***
+### Introduction
+* Connect to Twitch
+* Join a Channel
+* Send Messages
+* Reply to Messages
+
+***
+### Medium Stuff
+* If User is Moderator
+* If User is Sub
+* If User is Follower
+* Ban/TimeOut User
+
+***
+### Util
+* Automatic Messages
+* Custom Commands
+* Coins System
