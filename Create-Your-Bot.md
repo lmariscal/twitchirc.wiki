@@ -34,4 +34,4 @@ public class Main {
 
 ***
 #### Next Topic: 
-Connect to Twitch
+[Connect to Twitch](https://github.com/CavariuX/TwitchIRC/wiki/Connect-to-Twitch)
