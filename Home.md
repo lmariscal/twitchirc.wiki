@@ -1,6 +1,6 @@
 # TwitchIRC Lib made by CavariuX
 ###TwitchIRC v1.0-alpha
-Here you an find all Information about the Lib also some mini tutorials aobut how to create your Bot!
+Here you can find all Information about the Lib also some mini tutorials aobut how to create your Bot!
 
 ***
 ### Introduction
