@@ -4,6 +4,7 @@ Here you can find all Information about the Lib also some mini tutorials aobut h
 
 ***
 ### Introduction
+* Create Your Bot
 * Connect to Twitch
 * Join a Channel
 * Send Messages
