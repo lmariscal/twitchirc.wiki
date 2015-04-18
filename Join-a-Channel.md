@@ -29,4 +29,4 @@ public class Main {
 ```
 ***
 #### Next Topic: 
-Send Messages
+[Send Messages](https://github.com/CavariuX/TwitchIRC/wiki/Send-Messages)
