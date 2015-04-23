@@ -1,5 +1,5 @@
 # TwitchIRC Lib made by CavariuX
-###TwitchIRC v1.0-alpha
+###TwitchIRC v1.2-alpha
 ####[JavaDocs](http://cavariux.github.io/TwitchIRC/)
 Here you can find all Information about the Lib also some mini tutorials aobut how to create your Bot!
 
