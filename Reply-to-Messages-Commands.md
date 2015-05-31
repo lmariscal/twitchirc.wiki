@@ -1,5 +1,3 @@
-###### We will be using the code from previous Tutorials.
-
 You will need the object of the Bot.
 We will be doing this on the Bot class.
 
