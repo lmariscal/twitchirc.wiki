@@ -30,4 +30,4 @@ public class Main {
 ```
 ***
 #### Next Topic: 
-Reply to Messages
+[Reply to Messages](https://github.com/CavariuX/TwitchIRC/wiki/Reply-to-Messages-Commands)
