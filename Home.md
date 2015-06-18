@@ -18,7 +18,7 @@ Here you can find all Information about the Lib also some mini tutorials aobut h
 * Channel Object
 
 ***
-### Util
+### Extra
 * Automatic Messages
 * Custom Commands
 * Coins System
