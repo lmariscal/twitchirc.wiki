@@ -9,7 +9,7 @@
 ***
 #### Medium Stuff
 * [User Object](https://github.com/CavariuX/TwitchIRC/wiki/User-Object)
-* Channel Object
+* [Channel Object](https://github.com/CavariuX/TwitchIRC/wiki/Channel-Object)
 
 ***
 #### Extra
