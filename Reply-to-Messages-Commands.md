@@ -1,7 +1,7 @@
 You will need the object of the Bot.
 We will be doing this on the Bot class.
 
-When a message is resived this method will be called, so you will overwrite it
+When a message is recived this method will be called, so you will overwrite it
 ```java
 	@Override
 	public void onMessage(User user, Channel channel, String message)
