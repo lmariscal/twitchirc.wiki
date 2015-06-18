@@ -13,7 +13,7 @@ package tk.cavariux.twitchirctest.Core;
 
 import java.io.IOException;
 
-import tk.cavariux.twitchirc.Chat.Channel;
+import com.cavariux.twitchirc.Chat.Channel;
 
 public class Main {
 
