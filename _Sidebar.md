@@ -12,7 +12,7 @@
 * Channel Object
 
 ***
-#### Util
+#### Extra
 * Automatic Messages
 * Custom Commands
 * Coins System
