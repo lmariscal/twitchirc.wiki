@@ -5,7 +5,7 @@
 Here you can find all Information about the Lib also some mini tutorials aobut how to create your Bot!
 
 ***
-### Introduction
+#### Introduction
 * [Create Your Bot](https://github.com/CavariuX/TwitchIRC/wiki/Create-Your-Bot)
 * [Connect to Twitch](https://github.com/CavariuX/TwitchIRC/wiki/Connect-to-Twitch)
 * [Join a Channel](https://github.com/CavariuX/TwitchIRC/wiki/Join-a-Channel)
@@ -13,12 +13,12 @@ Here you can find all Information about the Lib also some mini tutorials aobut h
 * [Reply to Messages](https://github.com/CavariuX/TwitchIRC/wiki/Reply-to-Messages-Commands)
 
 ***
-### Medium Stuff
+#### Medium Stuff
 * [User Object](https://github.com/CavariuX/TwitchIRC/wiki/User-Object)
-* Channel Object
+* [Channel Object](https://github.com/CavariuX/TwitchIRC/wiki/Channel-Object)
 
 ***
-### Extra
+#### Extra
 * Automatic Messages
 * Custom Commands
 * Coins System
