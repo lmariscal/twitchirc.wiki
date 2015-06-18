@@ -21,3 +21,5 @@ _This Method is in test cause I cant test it, please send feedback_
 ```java
 User#.isSubscribed(Channel channel);
 ```
+
+_If you are new to Java or coding you may not be familiarized to Object# that means that you need a variable of that object to get that method_
