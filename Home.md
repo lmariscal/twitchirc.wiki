@@ -14,7 +14,7 @@ Here you can find all Information about the Lib also some mini tutorials aobut h
 
 ***
 ### Medium Stuff
-* User Object
+* [User Object](https://github.com/CavariuX/TwitchIRC/wiki/User-Object)
 * Channel Object
 
 ***
