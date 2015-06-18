@@ -1,14 +1,9 @@
 ###### We will be using the code from previous Tutorials.
 
-You should follow this syntax or It will not work.
-First make a try catch with a IOException (It means Twitch servers are down or your internet)          
+You should follow this syntax or It will not work.       
 Then start the bot.
 ```java
-		try {
-			bot.connect();
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+		bot.connect();
 		//Join Channels and Method Calling
 		bot.start();
 ```
