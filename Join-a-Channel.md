@@ -17,11 +17,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		CavsBot bot = new CavsBot();
-		try {
-			bot.connect();
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+		bot.connect();
 		bot.joinChannel("#channel");
 		bot.start();
 	}
