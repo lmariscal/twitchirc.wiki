@@ -14,11 +14,8 @@ Here you can find all Information about the Lib also some mini tutorials aobut h
 
 ***
 ### Medium Stuff
-* If User is Moderator
-* If User is Sub
-* If User is Follower
-* Ban/TimeOut User
-* Is Stream Live
+* User Object
+* Channel Object
 
 ***
 ### Util
