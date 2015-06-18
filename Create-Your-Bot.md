@@ -3,7 +3,7 @@ _Make a Class with the name of your Bot (This Case "CavsBot") and Extend it to *
 ```java
 package tk.cavariux.twitchirctest.Core;
 
-import tk.cavariux.twitchirc.Core.TwitchBot;
+import com.cavariux.twitchirc.Core.TwitchBot;
 
 public class CavsBot extends TwitchBot
 {
