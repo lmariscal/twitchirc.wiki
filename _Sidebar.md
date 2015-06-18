@@ -1,3 +1,4 @@
+***
 #### Introduction
 * [Create Your Bot](https://github.com/CavariuX/TwitchIRC/wiki/Create-Your-Bot)
 * [Connect to Twitch](https://github.com/CavariuX/TwitchIRC/wiki/Connect-to-Twitch)
@@ -9,3 +10,11 @@
 #### Medium Stuff
 * [User Object](https://github.com/CavariuX/TwitchIRC/wiki/User-Object)
 * Channel Object
+
+***
+#### Util
+* Automatic Messages
+* Custom Commands
+* Coins System
+
+***
