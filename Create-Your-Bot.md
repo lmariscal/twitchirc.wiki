@@ -14,8 +14,8 @@ Then Make a constructor with your Username and your OauthKey:
 ```java
 public CavsBot ()
 {
-	this.setUsername("YourUsername");
-	this.setOauth_Key("YourOauthKey");
+	this.setUsername("YourUsername"); //this.setUsername("CavsBot"); 
+	this.setOauth_Key("YourOauthKey"); //this.setOauth_Key("oauth:9kvd020oj3wgcrsyafoaofrt3uv7bi");
 }
 ```
 
@@ -31,6 +31,7 @@ public class Main {
 
 }
 ```
+_I changed the imports from 'tk.cavariux' to 'com.cavariux' cause I bought the domain_
 
 ***
 #### Next Topic: 
