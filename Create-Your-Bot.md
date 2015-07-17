@@ -19,7 +19,7 @@ public CavsBot ()
 }
 ```
 
-Then Make a Main Class with and create an Object of your Bot
+Then Make a Main Class and create an Object of your Bot
 ```java
 package tk.cavariux.twitchirctest.Core;
 
