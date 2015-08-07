@@ -1,6 +1,6 @@
 ###### We will be using the code from previous Tutorials.
 
-You should follow this syntax or It will not work.       Connect the bot with TwitchIRC#.connect();
+You should follow this syntax or It will not work.       Connect the bot with TwitchBotC#.connect();
 Then start the bot.
 ```java
 		bot.connect();
