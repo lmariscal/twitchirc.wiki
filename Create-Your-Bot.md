@@ -1,11 +1,23 @@
 _Make a Class with the name of your Bot (This Case "CavsBot") and Extend it to **TwitchBot**._
 
+#####TwitchIRC
 ```java
 package tk.cavariux.twitchirctest.Core;
 
 import com.cavariux.twitchirc.Core.TwitchBot;
 
 public class CavsBot extends TwitchBot
+{
+}
+```
+
+#####Light-TwitchIRC
+```java
+package tk.cavariux.twitchirctest.Core;
+
+import com.cavariux.twitchirc.Core.LightTwitchBot;
+
+public class CavsBot extends LightTwitchBot
 {
 }
 ```
