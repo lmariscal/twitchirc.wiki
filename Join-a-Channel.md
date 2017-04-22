@@ -3,7 +3,8 @@ To join a channel just use the bot method "joinchannel":
 ```java
 bot.joinChannel("#channel");
 ```
-You can join a channel when you want.
+You can join a channel when you want.  
+**The channel should be all lowercase**
 
 Complete Code:
 ```Java
