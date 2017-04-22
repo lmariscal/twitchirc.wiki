@@ -19,7 +19,7 @@ public class Main {
 
 	public static void main(String[] args) {
 		CavsBot bot = new CavsBot();
-	        bot.connect();
+	      bot.connect();
 		bot.start();
 	}
 }
