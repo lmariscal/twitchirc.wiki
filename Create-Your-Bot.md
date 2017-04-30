@@ -30,6 +30,17 @@ public CavsBot ()
 	this.setOauth_Key("YourOauthKey"); //this.setOauth_Key("oauth:9kvd020oj3wgcrsyafoaofrt3uv7bi");
 }
 ```
+After August of 2016 you need a ClientID to access the TwitchAPI, this is not a needed step but will remove some features of the plugin making them return errors/null.  
+To add a clientID please follow this [guide](https://blog.twitch.tv/client-id-required-for-kraken-api-calls-afbb8e95f843)  
+After that just copy and paste the clientID to the constructor
+```java
+public CavsBot ()
+{
+	this.setUsername("YourUsername"); //this.setUsername("CavsBot"); 
+	this.setOauth_Key("YourOauthKey"); //this.setOauth_Key("oauth:9kvd020oj3wgcrsyafoaofrt3uv7bi");
+	this.setClientID("YourCliendID"); //this.setClientID("axjhfp777tflhy0yjb5sftsil");
+}
+```
 
 Then Make a Main Class and create an Object of your Bot
 ```java
