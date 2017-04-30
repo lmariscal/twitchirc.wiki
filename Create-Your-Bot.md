@@ -1,6 +1,6 @@
 _Make a Class with the name of your Bot (This Case "CavsBot") and Extend it to **TwitchBot**._
 
-#####TwitchIRC
+##### TwitchIRC
 ```java
 package tk.cavariux.twitchirctest.Core;
 
