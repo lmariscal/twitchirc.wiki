@@ -11,7 +11,7 @@ public class CavsBot extends TwitchBot
 }
 ```
 
-#####Light-TwitchIRC
+##### Light-TwitchIRC
 ```java
 package tk.cavariux.twitchirctest.Core;
 
