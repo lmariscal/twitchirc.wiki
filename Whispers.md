@@ -4,8 +4,7 @@ We will be doing this on the Bot class.
 When a whisper is recived this method will be called, so you will overwrite it  
 ```java
 	@Override
-	public void onWhisper(User user, String message)
-	{
+	public void onWhisper(User user, String message) {
 		
 	}
 ```
